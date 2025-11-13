@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><title>Día de la Tradición - Música</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>E.E.S.T.N 3</h1>
+  <p>Cultura musical</p>
+  <img src="logo4.png"></header>
+<nav><a href="index.html">Introducción</a><a href="figuras.html">Figuras</a><a href="comidas.html">Comidas</a><a href="musica.html">Música</a></nav>
+<div class="carousel">
+  
+  <div class="carousel-track">
+    <div class="menu-card" onclick="goToSection('index.html')"><h2>Introducción</h2></div>
+    <div class="menu-card" onclick="goToSection('figuras.html')"><h2>Figuras</h2></div>
+    <div class="menu-card" onclick="goToSection('comidas.html')"><h2>Comidas</h2></div>
+    <div class="menu-card" onclick="goToSection('musica.html')"><h2>Música</h2></div>
+  </div>
+  <button class="carousel-btn prev" onclick="moveCarousel(-1)"><img src="flecha-izq.svg"></button>
+  <button class="carousel-btn next" onclick="moveCarousel(1)"><img src="flecha-der.svg"></button>
+</div>
+<section>
+  <div class="card"><h3>Chacarera</h3><span style="display: flex;"><img src="chacarera.jpeg" frameborder="0" allowfullscreen  style="margin-right: 15px;"><p>La chacarera es un género folclórico de Argentina, especialmente de la provincia de Santiago del Estero, que combina música, canto y danza. Es un estilo rítmico y alegre que se baila en pareja y se caracteriza por su estructura de rondas y vueltas, acompañada de instrumentos como la guitarra, el bombo legüero y el violín. Su nombre proviene de "chacarero", el trabajador de la chacra o granja, ya que se bailaba en el campo antes de extenderse a las ciudades.</p></span></div>
+  <div class="card"><h3>Carnavalito</h3><span style="display: flex;"><img src="carnavalito.jpeg" frameborder="0" allowfullscreen  style="margin-right: 15px;"><p>El carnavalito es una danza folclórica y género musical de origen prehispánico, común en el noroeste argentino (Jujuy, Salta) y el altiplano boliviano. Es una expresión alegre y colectiva que se realiza en grupo, con pasos sencillos como rondas y filas, dirigidas por una persona con un pañuelo. Su música, alegre y pentatónica, se acompaña tradicionalmente de instrumentos como quenas, charangos y bombos.</p></spam></div>
+  <div class="card"><h3>Tango</h3><span style="display: flex;"><img src="danza-tango.png" frameborder="0" allowfullscreen style="margin-right: 15px;"><p>El tango surge en los márgenes del Río de la Plata hacia fines del siglo XIX, como respuesta y expresión de una búsqueda de identidad y de libertad. 
+    El tango es una expresión artística y cultural del Río de la Plata que fusiona música, danza, poesía y canto, surgida en el siglo XIX por la mezcla de culturas africanas, criollas e inmigrantes europeos. Se caracteriza por un ritmo y melodía particulares, con instrumentos como el bandoneón, violín, piano y guitarra, y se baila en pareja. Es un símbolo de la identidad rioplatense que se ha difundido mundialmente y se practica en milongas y espectáculos. 
+  </p></span></div>
+  <div class="card"><h3>Zamba</h3><span style="display: flex;"><img src="danza-zamba.png" frameborder="0" allowfullscreen style="margin-right: 15px;"><p>Es un baile de pareja en compás de \(3/4\) (tres por cuatro) que se baila con un pañuelo, tiene pasos como el "sobrepaso" y se estructura típicamente en dos partes, con una coreografía que incluye el arresto, la media vuelta y la vuelta entera.</p></span></div>
+  <div class="card"><h3>El gato</h3><span style="display: flex;"><img src="danza-gato.png" frameborder="0" allowfullscreen style="margin-right: 15px;"><p>El gato es una danza folclórica argentina de carácter alegre y picaresco, que representa un galanteo entre pareja. Se baila en pareja suelta y su ritmo vivo se basa en el "paso criollo", que se realiza en tres tiempos: largo-corto-corto. La coreografía típica incluye figuras como la vuelta entera, el giro, el zapateo y el zarandeo, culminando con un encuentro entre los bailarines.</p></span></div>
+</section>
+<footer><p>6to 3ra – Escuela de Educación Secundaria Técnica 3</p></footer>
+<script src="script.js"></script>
+</body></html>

@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #f9f4e8;
+  color: #333;
+}
+header {
+  background: #d0dfff;
+  color: #193da0;
+  text-align: center;
+  padding: 20px;
+}
+nav {
+  background: #193da0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 0;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+nav a:hover {
+  background: #d0dfff;
+}
+.carousel {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 900px;
+  margin: 20px auto;
+}
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+.menu-card {
+  min-width: 100%;
+  padding: 40px;
+  box-sizing: border-box;
+  background: white;
+  margin: 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  cursor: pointer;
+  text-align: center;
+}
+.menu-card h2 {
+  margin-bottom: 10px;
+  color: #191ca3;
+}
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(42, 87, 172, 0.7);
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.carousel-btn:hover {
+  background: rgb(65, 169, 196);
+}
+.carousel-btn img {
+  width: 32px;
+  height: 32px;
+}
+.carousel-btn.prev { left: 10px; }
+.carousel-btn.next { right: 10px; }
+@media (max-width: 768px) {
+  .carousel-btn img {
+    width: 24px;
+    height: 24px;
+  }
+}
+@media (max-width: 480px) {
+  .carousel-btn img {
+    width: 18px;
+    height: 18px;
+  }
+}
+section {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+.food-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+.food-card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+footer {
+  background: #193da0;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}

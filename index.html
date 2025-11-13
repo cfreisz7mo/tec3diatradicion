@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Día de la Tradición - Página Principal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>E.E.S.T.N 3</h1>
+  <p>10 de noviembre – Dia de la tradicion</p>
+  <img src="logo4.png">
+</header>
+<nav>
+  <a href="index.html">Introducción</a>
+  <a href="figuras.html">Figuras</a>
+  <a href="comidas.html">Comidas</a>
+  <a href="musica.html">Música</a>
+</nav>
+<div class="carousel">
+  
+  <div class="carousel-track">
+    <div class="menu-card" onclick="goToSection('index.html')"><h2>Introducción</h2><p>Historia y sentido del Día de la Tradición.</p></div>
+    <div class="menu-card" onclick="goToSection('figuras.html')"><h2>Figuras</h2><p>José Hernández y Martín Fierro.</p></div>
+    <div class="menu-card" onclick="goToSection('comidas.html')"><h2>Comidas Típicas</h2><p>Recetas y comidas tradicionales.</p></div>
+    <div class="menu-card" onclick="goToSection('musica.html')"><h2>Música Criolla</h2><p>Chacareras, carnavalitos y más.</p></div>
+  </div>
+  <button class="carousel-btn prev" onclick="moveCarousel(-1)"><img src="flecha-izq.svg"></button>
+  <button class="carousel-btn next" onclick="moveCarousel(1)"><img src="flecha-der.svg"></button>
+</div>
+<section>
+  <h2>Una fecha dedicada a rendir homenaje a las costumbres y valores nacionales</h2>
+  <div class="card"><p>El Día de la Tradición se celebra cada 10 de noviembre en Argentina en homenaje a José Hernández.</p>
+    <p>El 10 de noviembre se celebra en Argentina el Día de la Tradición, una fecha dedicada a homenajear las costumbres y valores que forman la identidad nacional. Esta fecha fue establecida en honor al nacimiento de José Hernández, autor de Martín Fierro, un poema que retrata la vida y el espíritu del gaucho argentino, figura emblemática de la cultura rural del país.
+    <p>El Día de la Tradición no solo rinde tributo a José Hernández, sino también a las tradiciones populares que pasaron de generación en generación y que conforman el legado cultural del país. En cada rincón de Argentina, esta jornada es una oportunidad para recordar las raíces nacionales y para preservar las costumbres gauchas de generación en generación.</p></div>
+</section>
+<footer><p>6to 3ra – Escuela de Educación Secundaria Técnica 3</p></footer>
+<script src="script.js"></script>
+</body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><title>Día de la Tradición - Comidas</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>E.E.S.T.N 3</h1>
+  <p>Comidas tradicionales</p>
+  <img src="logo4.png"></header>
+<nav><a href="index.html">Introducción</a><a href="figuras.html">Figuras</a><a href="comidas.html">Comidas</a><a href="musica.html">Música</a></nav>
+<div class="carousel">
+  
+  <div class="carousel-track">
+    <div class="menu-card" onclick="goToSection('index.html')"><h2>Introducción</h2></div>
+    <div class="menu-card" onclick="goToSection('figuras.html')"><h2>Figuras</h2></div>
+    <div class="menu-card" onclick="goToSection('comidas.html')"><h2>Comidas</h2></div>
+    <div class="menu-card" onclick="goToSection('musica.html')"><h2>Música</h2></div>
+  </div>
+  <button class="carousel-btn prev" onclick="moveCarousel(-1)"><img src="flecha-izq.svg"></button>
+  <button class="carousel-btn next" onclick="moveCarousel(1)"><img src="flecha-der.svg"></button>
+</div>
+<section class="grid">
+  <div class="food-card"><a href="https://www.youtube.com/watch?v=o5Gm1ZmSfvE"><h3>Asado</h3><img src="asado.jpeg"></div></a>
+  <div class="food-card"><a href="https://www.youtube.com/watch?v=TQI3rQ3IpQE"><h3>Empanadas</h3><img src="empanadas.jpeg"></div></a>
+  <div class="food-card"><a href="https://www.youtube.com/watch?v=ZBlLDfIbmbw"><h3>Locro</h3><img src="locrito.jpg"></div></a>
+  <div class="food-card"><a href="https://www.youtube.com/watch?v=IcV3-DSPb6Q"><h3>Pastelitos</h3><img src="pastelitos.jpg"></div></a>
+  <div class="food-card"><a href="https://www.youtube.com/watch?v=wYvx9fLtfLI"><h3>Alfajor</h3><img src="alfajor-negro-relleno-de-dulce-de-leche.jpg"></div></a>
+  <div class="food-card"><a href="https://www.youtube.com/watch?v=8jXWTmdnUCU"><h3>Milanesas</h3><img src="the-varieties-of-the-argentinean-milanesa-700929.jpg"></div></a>
+  <div class="food-card"><a href="https://www.youtube.com/watch?v=td1f9sNSdYQ"><h3>Torta Frita</h3><img src="tortafrita.jpg"></div></a>
+  <div class="food-card"><a href="https://www.youtube.com/watch?v=7MVwgklxOA4"><h3>Choripan</h3><img src="choripan.jpg"></div></a>
+</section>
+<section>
+<h2>Alfajores de maicena</h2>
+<div class="card" style="content: center; align-items: center; display: flex;">
+  <img src="AlfajoresMaicena.jpg"  style="margin-right: 15px;object-fit: cover;max-width: 100%; max-height: 100%;">
+</div>
+</section>
+<footer><p>6to 3ra – Escuela de Educación Secundaria Técnica 3Ténica 3</p></footer>
+<script src="script.js"></script>
+</body></html>
